@@ -1,2 +1,2 @@
-# MyCursor
-cursor skill、rule紀錄
+# AIWorkspace
+AI skill、rule紀錄
